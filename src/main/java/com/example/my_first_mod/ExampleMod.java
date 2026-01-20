@@ -1,4 +1,4 @@
-package com.example;
+package com.example.my_first_mod;
 
 import net.fabricmc.api.ModInitializer;
 
